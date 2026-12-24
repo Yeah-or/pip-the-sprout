@@ -30,6 +30,19 @@ Pip works at a desk, reads in an armchair shaped like a flower bud, stretches an
 | --- | --- | --- | --- |
 | <img src="media/pip-desk.gif" width="190" alt="Pip types on a small laptop at a wooden desk"> | <img src="media/pip-chair.gif" width="190" alt="Pip reads a book in a coral armchair shaped like a bud"> | <img src="media/pip-mat.gif" width="190" alt="Pip stretches on a rolled out blanket"> | <img src="media/pip-piano.gif" width="190" alt="Pip plays a small piano with a leaf for a lid"> |
 
+## Every thing in four looks
+
+Each thing in the home comes in four looks: forest, Petrykivka folk painting, sea and space. You can dress the whole home at once or mix them thing by thing. Pip keeps using his things in any look.
+
+| Forest | Petrykivka | Sea | Space |
+| --- | --- | --- | --- |
+| <img src="media/look-forest.jpg" width="190" alt="The trunk room with wooden things and leaves"> | <img src="media/look-painted.jpg" width="190" alt="The same room with white furniture painted with red flowers"> | <img src="media/look-sea.jpg" width="190" alt="The same room with shells, corals and pearls"> | <img src="media/look-space.jpg" width="190" alt="The same room with planets, stars and glowing lines"> |
+| <img src="media/look-forest-root.jpg" width="190" alt="The root room with an armchair shaped like a bud"> | <img src="media/look-painted-root.jpg" width="190" alt="The root room with a painted armchair and a white stove"> | <img src="media/look-sea-root.jpg" width="190" alt="The root room with an armchair shaped like a shell"> | <img src="media/look-space-root.jpg" width="190" alt="The root room with a round capsule armchair"> |
+
+| At a painted piano | In a shell armchair | With a comet guitar |
+| --- | --- | --- |
+| <img src="media/look-piano.gif" width="240" alt="Pip plays a white piano painted with red flowers"> | <img src="media/look-chair.gif" width="240" alt="Pip reads in a pink armchair shaped like a shell"> | <img src="media/look-guitar.gif" width="240" alt="Pip plays a dark blue guitar with stars"> |
+
 ## Three places to live in
 
 | Winter forest | Blooming hills | Evening city by the river |
@@ -55,6 +68,6 @@ All rights reserved, see [LICENSE](LICENSE). You can look and share the link, bu
 
 Спершу в Піпа порожня нора. Згодом відкривається кімната в корені, а потім і у стовбурі. Кожна нова кімната порожня: ти наповнюєш її, поки йдеш до цілі. Між поверхами Піп їздить у човнику під квіткою.
 
-Піп користується своїми речами: працює за столом, читає в кріслі-бутоні, розтягується й медитує на ковдрі, тренується з гантелями, грає на гітарі та піаніно. Навколо паростка може бути зимовий ліс, квітучі пагорби або вечірнє місто над річкою.
+Піп користується своїми речами: працює за столом, читає в кріслі-бутоні, розтягується й медитує на ковдрі, тренується з гантелями, грає на гітарі та піаніно. Кожна річ має чотири вигляди: ліс, петриківський розпис, море й космос. Можна змінити весь дім одразу або змішувати. Навколо паростка може бути зимовий ліс, квітучі пагорби або вечірнє місто над річкою.
 
 Код і 3D-сцени лежать у закритому репозиторії. Усі права захищено: дивитись і ділитися посиланням можна, використовувати персонажа, картинки й тексти ні.

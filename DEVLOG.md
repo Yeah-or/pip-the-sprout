@@ -13,6 +13,7 @@
 - Pip uses his things. He works at a desk, reads in an armchair shaped like a flower bud, stretches and meditates on a blanket, trains with dumbbells, plays the guitar and a small piano with a leaf for a lid.
 - The mirror stays empty until Pip walks up and looks into it.
 - Pip's own radio: three calm tunes for focused work, written from scratch.
+- Every thing in the home now has four looks: forest, Petrykivka folk painting, sea and space. That is 105 new models, from a shell armchair to a piano with constellations on its lid. The word on the wall changes too: carved, painted, made of rope or glowing.
 
 ## 2026-12-23
 
