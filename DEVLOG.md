@@ -1,5 +1,13 @@
 # Devlog
 
+## 2026-12-25
+
+- The home now has all the floors it will ever have, a big yard and a small deck up on the leaves.
+- Seven places to live in, each by day and in the evening, with people, cars, boats and animals.
+- Three more looks for every thing: clean line, grandma's house and aura. That makes seven.
+- Pip learned 28 new things to do: he cooks, paints, takes a bath, swings, flies a kite, looks at the stars.
+- A calm screen for those who want just their plan, without the house.
+
 ## 2026-12-24
 
 - The whole home is now one carved shape seen by one camera, so moving between rooms has no cuts and no jumps. All rooms and their things are visible at once, like in a dollhouse.
